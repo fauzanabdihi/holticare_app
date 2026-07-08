@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "770838682680",
+    "project_id": "holticareapp",
+    "storage_bucket": "holticareapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:770838682680:android:f68c56e45d57a13d331acd",
+        "android_client_info": {
+          "package_name": "com.example.holticare_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "770838682680-kma1g30ioac2ev9uns68hce8e04ao7ej.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTcmWW7w4kzT3A8TvhLe1Zop5vUVZhkG8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "770838682680-kma1g30ioac2ev9uns68hce8e04ao7ej.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "770838682680-g4l0prb9o9nvn7csg0ld15oe4tdl043n.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.holticareApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
